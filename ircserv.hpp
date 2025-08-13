@@ -1,0 +1,7 @@
+#define EOL "\r\n"
+#define EOL_LEN 2
+#define MAX_MESSAGE_SIZE 512
+#define CONNECTION_QUEUE_SIZE 10
+#define CHANNEL_PREFIX '#'
+#define NICK_NAME_MAX_LENGTH 9
+#define CHANNEL_NAME_MAX_LENGTH 50
